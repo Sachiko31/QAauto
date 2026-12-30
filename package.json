@@ -1,0 +1,23 @@
+{
+  "name": "qaauto",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Sachiko31/QAauto#readme",
+  "bugs": {
+    "url": "https://github.com/Sachiko31/QAauto/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/Sachiko31/QAauto.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "chalk": "^6.0.1"
+  }
+}
